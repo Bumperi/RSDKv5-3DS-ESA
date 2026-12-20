@@ -1,5 +1,5 @@
 BasicInfo:
-  Title                   : "Sonic Mania"
+  Title                   : "Sonic Mania: Extra Slot Amy"
   ProductCode             : "CTR-P-SNMA" # You can make this whatever you want, it doesn't have to follow the Nintendo standard
   Logo                    : Nintendo # Nintendo / Licensed / Distributed / iQue / iQueForSystem
 
@@ -57,7 +57,7 @@ AccessControlInfo:
 
   # Process Settings
   MemoryType                    : Application # Application/System/Base
-  SystemMode                    : 64MB # 64MB(Default)/96MB/80MB/72MB/32MB
+  SystemMode                    : 80MB # 64MB(Default)/96MB/80MB/72MB/32MB
   IdealProcessor                : 0
   AffinityMask                  : 1
   Priority                      : 16

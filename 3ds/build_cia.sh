@@ -6,8 +6,8 @@ if [ -z "$1" ]; then
     exit 1
 fi
 
-APP_NAME="Sonic Mania"
-APP_AUTH="SaturnSH2x2, Rubberduckycooly"
+APP_NAME="Sonic Mania: Extra Slot Amy"
+APP_AUTH="SaturnSH2x2, Rubberduckycooly, KiaraGale, TroopSushi"
 
 mkdir -p out
 rm -rf out/*
@@ -19,6 +19,6 @@ rm -rf out/*
 ./bannertool makesmdh -s "$APP_NAME" -l "$APP_NAME" -p "$APP_AUTH" -i ./48x48.png -o out/icon.icn
 
 # build CIA
-./makerom -f cia -o out/SonicMania.cia -DAPP_ENCRYPTED=false -elf "$1" -rsf ./SonicMania.rsf -exefslogo -target t -icon out/icon.icn -banner out/banner.bnr
+./makerom -f cia -o out/SonicManiaESA.cia -DAPP_ENCRYPTED=false -elf "$1" -rsf ./SonicMania.rsf -exefslogo -target t -icon out/icon.icn -banner out/banner.bnr
 
 echo "Built .cia"
