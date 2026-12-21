@@ -19,6 +19,6 @@ rm -rf out/*
 ./bannertool makesmdh -s "$APP_NAME" -l "$APP_NAME" -p "$APP_AUTH" -i ./48x48.png -o out/icon.icn
 
 # build CIA
-./makerom -f cia -o out/SonicManiaESA.cia -DAPP_ENCRYPTED=false -elf "$1" -rsf ./SonicMania.rsf -exefslogo -target t -icon out/icon.icn -banner out/banner.bnr
+./makerom -f cia -o out/SonicManiaAmy.cia -DAPP_ENCRYPTED=false -elf "$1" -rsf ./SonicMania.rsf -exefslogo -target t -icon out/icon.icn -banner out/banner.bnr
 
 echo "Built .cia"
