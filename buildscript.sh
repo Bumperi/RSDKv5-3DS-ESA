@@ -2,11 +2,12 @@
 set -ex
 
 echo "## Cloning repos"
-git clone --recursive https://github.com/Rubberduckycooly/Sonic-Mania-Decompilation.git
-git clone --recursive https://github.com/SaturnSH2x2/RSDKv5-Decompilation.git Sonic-Mania-Decompilation/dependencies/v5_3DS
+git clone --recursive https://github.com/Bumperi/Sonic-Mania-Decomp-Extra-Slot-Amy.git
+git clone --recursive https://github.com/Bumperi/RSDKv5-3DS-ESA.git Sonic-Mania-Decomp-Extra-Slot-Amy/dependencies/v5_3DS
 
 echo "## Switching to 3ds-main branch"
-cd Sonic-Mania-Decompilation/dependencies/v5_3DS
+cd Sonic-Mania-Decomp-Extra-Slot-Amy/dependencies/v5_3DS
+git checkout 3ds-main
 cd ../../
 
 echo "## Creating build directory"
